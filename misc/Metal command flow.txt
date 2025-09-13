@@ -1,0 +1,43 @@
+The Metal Command Flow-
+
+1. Device (MTL::Device)
+    This is the “factory building” → your GPU.
+
+2. Command Queue (MTL::CommandQueue)
+    This is like a “conveyor belt” → where CPU sends jobs to GPU.
+    It holds command buffers until GPU is ready to process them.
+    You create this once from the device.
+    Each job = “command buffer”.
+
+3. Command Buffer (MTL::CommandBuffer)
+    This is like a “job ticket” → a collection of commands to run.
+    It holds all the work you want to do on the GPU.
+    You create this from the command queue.
+    It can hold multiple commands (e.g., compute, render).
+    It says:
+        what data to use (buffers/textures),
+        what kernel function to run,
+        how many threads to launch.
+
+4. Encoders (MTL::ComputeCommandEncoder, etc.)
+    These are like “job writers” → they fill the command buffer with work.
+    They specify what to do with the data and how to run it.
+    You create these from the command buffer.
+    Examples:
+        - Compute encoder for compute tasks
+        - Render encoder for graphics tasks
+        - Blit encoder for memory transfers
+
+    You can have multiple encoders in a single command buffer.
+
+5. Buffers and Textures
+    These are like “data containers” → they hold the data you want to process.
+    You create these from the device.
+    They can be used by encoders to read/write data during execution.
+
+6. Commit & Execute
+    After filling the command buffer with encoders, you commit it.
+    This sends the command buffer to the command queue.
+    The GPU picks it up and executes the commands.
+    You can wait for completion or let it run asynchronously.
+

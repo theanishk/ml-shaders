@@ -1,0 +1,4 @@
+/Users/anishkumar/Desktop/Code/MetalApp/build/CMakeFiles/MetalApp.dir
+/Users/anishkumar/Desktop/Code/MetalApp/build/CMakeFiles/MetalShaders.dir
+/Users/anishkumar/Desktop/Code/MetalApp/build/CMakeFiles/edit_cache.dir
+/Users/anishkumar/Desktop/Code/MetalApp/build/CMakeFiles/rebuild_cache.dir

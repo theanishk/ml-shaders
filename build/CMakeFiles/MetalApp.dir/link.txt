@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/MetalApp.dir/src/main.cpp.o CMakeFiles/MetalApp.dir/src/MetalApp.cpp.o -o MetalApp

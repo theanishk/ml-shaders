@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+5d9c68469f455bdded66e3eccdaf6a1c CMakeFiles/MetalShaders
+72dc22f971b46d21a2363710fc57f462 default.metallib
